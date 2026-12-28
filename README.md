@@ -37,4 +37,3 @@ Before launch, use the baseline CTR and the smallest improvement worth adopting 
 
 Report the difference in percentage points (B − A) and its 95% confidence interval. Recommend switching to **Enroll Now** only if the increase is statistically significant, meets the minimum worthwhile improvement, and the signup results rule out an unacceptable decline. Define that decline before launch.
 
-**Status** — Experiment proposed. No visitor data or results are available yet.
